@@ -1,0 +1,10 @@
+name: Policy Probe B
+on:
+  pull_request_target:
+    types: [opened, edited]
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Policy probe B ran"
