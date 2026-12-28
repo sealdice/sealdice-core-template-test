@@ -1,5 +1,7 @@
 # SealDice
 
+测试测试测试
+
 ![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)
 ![Core](https://img.shields.io/badge/SealDice-Core-blue)
 
